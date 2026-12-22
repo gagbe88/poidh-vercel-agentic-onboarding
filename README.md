@@ -35,7 +35,7 @@ $0 spent, no account created, every step timestamped, secrets redacted.
    unless claimed via a private claim link — which is printed to stdout, the
    most-logged stream an agent has. That is the top fix Vercel should make. Permanence requires a human OAuth claim;
 Collins performed that one step, disclosed as the headline finding. Permanent URL:
-PERMANENT_URL_PENDING_CLAIM (replace after claim completes; never submit temporary).
+https://poidh-vercel-agentic-onboarding.vercel.app (claimed permanent URL).
 
 Full timestamped log: [`evidence/evidence-log.md`](evidence/evidence-log.md).
 The site in [`site/`](site/) is the polished breakdown and was deployed through

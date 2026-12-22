@@ -1,7 +1,5 @@
 # Claim text, poidh Base bounty 1626 (Vercel agentic onboarding)
-# BEFORE SUBMITTING: replace PERMANENT_URL_PENDING_CLAIM with the permanent Vercel URL
-# after Collins completes the human OAuth claim. Do not submit with a temporary URL.
-# Attach claim-screenshot.png.
+# Ready to submit: permanent URL claimed. Attach claim-screenshot.png.
 
 4m 16s to live, 60 minutes to death: Vercel's credential-free path self-destructs.
 
@@ -28,6 +26,6 @@ Scorecard: autonomy split (deploy 100% agent, permanence 0%), time 9/10, persist
 Prescriptions include scoped single-project deploy tokens so permanence stops needing
 a human browser session.
 
-Live site (permanent, claimed): PERMANENT_URL_PENDING_CLAIM
+Live site (permanent, claimed): https://poidh-vercel-agentic-onboarding.vercel.app
 Open-source repo: https://github.com/gagbe88/poidh-vercel-agentic-onboarding
 Bounty: https://poidh.xyz/base/bounty/1626
